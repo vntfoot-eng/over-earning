@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "source": "PROJECT02",
+  "generated_at": "2026-12-06T10:15:55.009963+00:00",
+  "candidates": [
+    {
+      "exchange": "ND",
+      "symbol": "DEMO",
+      "priority": 1,
+      "expires_at": "2026-12-06T22:15:55.009963+00:00",
+      "reason": "가상 테스트",
+      "catalyst_type": "earnings_momentum",
+      "earnings": "가상 실적",
+      "news": "",
+      "filings": "",
+      "catalyst": "가상 촉매",
+      "entry_sessions": [
+        "PRE",
+        "REGULAR"
+      ],
+      "entry_range_usd": [
+        10,
+        11
+      ],
+      "overnight_score": 75,
+      "invalidation": "가상 가설 무효화",
+      "risks": [
+        "가상 위험"
+      ],
+      "sources": []
+    }
+  ]
+}
